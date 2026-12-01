@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "SimpleMenuProgram",
+            "request": "launch",
+            "mainClass": "SimpleMenuProgram",
+            "projectName": "CPOneJavaProjectSectionFour_b1be277"
+        },
+        {
+            "type": "java",
+            "name": "Finals",
+            "request": "launch",
+            "mainClass": "Finals",
+            "projectName": "CPOneJavaProjectSectionFour_b1be277"
+        },
+        {
+            "type": "java",
             "name": "SignChecker",
             "request": "launch",
             "mainClass": "SignChecker",
