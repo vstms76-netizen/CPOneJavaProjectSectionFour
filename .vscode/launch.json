@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "SignChecker",
+            "request": "launch",
+            "mainClass": "SignChecker",
+            "projectName": "CPOneJavaProjectSectionFour_b1be277"
+        },
+        {
+            "type": "java",
             "name": "NumberCounter",
             "request": "launch",
             "mainClass": "NumberCounter",
